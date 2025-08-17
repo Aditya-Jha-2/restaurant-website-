@@ -1,0 +1,101 @@
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff;
+    color: #ffffff;
+}
+h1{
+align="center";
+}
+.reservation-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color:#888888;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.reservation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reservation-header h1 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.sign-in {
+    font-size: 0.9rem;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.reservation-form {
+    margin-top: 20px;
+}
+
+.step-1, .step-2 {
+    margin-bottom: 20px;
+}
+
+.step-1 h2, .step-2 h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    margin-right: 10px;
+}
+
+.input-group select, .input-group input {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: calc(100% - 20px);
+    font-size: 0.9rem;
+}
+
+.find-table-btn {
+    background-color: #3e362e;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.find-table-btn:hover {
+    background-color:#73766A;
+}
+
+.opentable-info {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.opentable-info p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+
+</style>

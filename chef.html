@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Chefs - Sizzle & Spice</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(to right, #fffaf5, #fef2e6);
+      color: #333;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-family: 'Forum', cursive;
+      font-size: 52px;
+      text-align: center;
+      color: #7b4b2a;
+      margin-bottom: 10px;
+    }
+
+    p.subtitle {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 50px;
+      color: #5e3b25;
+      font-style: italic;
+    }
+
+    .chefs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .chef-card {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .chef-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+    }
+
+    .chef-image {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .chef-card:hover .chef-image {
+      transform: scale(1.05);
+    }
+
+    .chef-info {
+      padding: 22px;
+    }
+
+    .chef-name {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #7b4b2a;
+    }
+
+    .chef-role {
+      font-size: 15px;
+      color: #b8743c;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .chef-desc {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 38px;
+      }
+
+      p.subtitle {
+        font-size: 16px;
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index1.html">Home</a>
+
+  <h1>Meet Our Chefs</h1>
+  <p class="subtitle">The talented team behind your favorite flavors at Sizzle & Spice</p>
+
+  <div class="chefs-grid">
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLH2EnDZYFzLn7E5LNuMXpzi_1xzwe010U6w&s" alt="Chef Anaya" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Anaya Kapoor</div>
+        <div class="chef-role">Executive Chef</div>
+        <p class="chef-desc">Bringing 15+ years of gourmet experience in fusion cuisine and signature Indian dishes.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://t3.ftcdn.net/jpg/02/65/16/18/360_F_265161867_nUORzZ1sfwADG6RoOsCPdf81KKYQdD3G.jpg" alt="Chef Ravi" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Ravi Sharma</div>
+        <div class="chef-role">Pastry Specialist</div>
+        <p class="chef-desc">A master in desserts and sweet creations that melt hearts and taste divine.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn0tG9YYTjC4tOUW1JRjgYNKfTDuQg15Kr4A&s" alt="Chef Meera" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Meera Das</div>
+        <div class="chef-role">Sous Chef</div>
+        <p class="chef-desc">Expert in South Indian delicacies and kitchen orchestration.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6PZ4k0w-z7dUtqzdTz8hHTfYvxMDaKUF0ElAMUPG77x6K2W9raWWcfjX0pWv_L2r695k&usqp=CAU" alt="Chef Arjun" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Arjun Rao</div>
+        <div class="chef-role">Grill Master</div>
+        <p class="chef-desc">Master of fire and spice, crafting grilled delights and smoky bites.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbPHkZawhykNCMPwUx9s04iR-15wC771ciA&s" alt="Chef Sanya" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Sanya Pillai</div>
+        <div class="chef-role">Salads & Starters</div>
+        <p class="chef-desc">Crafting fresh beginnings with taste and health in every bite.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://t3.ftcdn.net/jpg/06/67/91/62/360_F_667916270_eG2TWaRIvdewfYO0En3hlupI1Lge6anF.jpg" alt="Chef Vikram" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Vikram Joshi</div>
+        <div class="chef-role">Asian Cuisine</div>
+        <p class="chef-desc">Flavors from across Asia brought to life with creativity and skill.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNtsHQnrw2dtVWlwcm8U_6c63M89ZZisY8u-VFcnO3-yo-s68arhPpvQrd-YLrFZidQaE&usqp=CAU" alt="Chef Neha" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Neha Khan</div>
+        <div class="chef-role">Vegan Innovations</div>
+        <p class="chef-desc">Turning plant-based dreams into gourmet reality.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgvvt9o-cZINuz9MrU826KjK4AhLseUEhc0dFrD_UH-jgLxvxZQdJvbe8taSFlPHV8nek&usqp=CAU" alt="Chef Rakesh" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Rakesh Mehta</div>
+        <div class="chef-role">Continental Chef</div>
+        <p class="chef-desc">Refined European flavors, meticulously plated and passionately cooked.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://c8.alamy.com/comp/BT15F4/young-beautiful-female-chef-presenting-food-in-kitchen-BT15F4.jpg" alt="Chef Priya" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Priya Menon</div>
+        <div class="chef-role">Fusion Expert</div>
+        <p class="chef-desc">Creating global fusion that bridges continents and cultures.</p>
+      </div>
+    </div>
+
+    <div class="chef-card">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/048/180/464/small/portrait-of-a-confident-chef-with-a-white-background-free-photo.jpg" alt="Chef Tarun" class="chef-image">
+      <div class="chef-info">
+        <div class="chef-name">Chef Tarun Dev</div>
+        <div class="chef-role">Seafood Maestro</div>
+        <p class="chef-desc">From the ocean to your plate — freshness, flavor, finesse.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

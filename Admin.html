@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Team | Sizzle and Spice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #fff7f0, #fdf3e7);
+      color: #333;
+      padding: 30px;
+      position: relative;
+    }
+
+    .home-button {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: #3e362e;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      z-index: 10;
+    }
+
+    .home-button:hover {
+      background-color: #5a4f43;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2.5rem;
+      color: #3e362e;
+    }
+
+    .team-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-bottom: 50px;
+    }
+
+    .team-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+      padding: 20px;
+      width: 270px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+    .team-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #3e362e;
+    }
+
+    .team-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 5px;
+      color: #3e362e;
+    }
+
+    .team-card p.role {
+      font-weight: bold;
+      color: #5c4839;
+      margin-bottom: 10px;
+    }
+
+    .team-card p.description {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .waiter-section {
+      margin-top: 40px;
+    }
+
+    .waiter-section h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #3e362e;
+      margin-bottom: 25px;
+    }
+
+    .waiter-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .waiter-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .waiter-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .waiter-card h4 {
+      font-size: 1.1rem;
+      color: #3e362e;
+      margin-bottom: 8px;
+    }
+
+    .waiter-card p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .chef-button {
+      display: block;
+      margin: 50px auto 0;
+      padding: 14px 35px;
+      font-size: 1rem;
+      background-color: #3e362e;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .chef-button:hover {
+      background-color: #5a4f43;
+    }
+
+    @media (max-width: 600px) {
+      .team-card {
+        width: 90%;
+      }
+
+      .waiter-card {
+        width: 100%;
+      }
+
+      .home-button {
+        top: 15px;
+        right: 15px;
+        padding: 8px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="home-button" onclick="goToHome()">Home</button>
+
+  <h1>Meet Our Leadership</h1>
+
+  <div class="team-section">
+    <div class="team-card">
+      <img src="adi1.jpg" alt="Aditya">
+      <h3>Aditya</h3>
+      <p class="role">Owner</p>
+      <p class="description">Aditya is the visionary founder of Sizzle and Spice, with a passion for authentic North Indian cuisine and customer experience excellence.</p>
+    </div>
+    <div class="team-card">
+      <img src="parth.jpg" alt="Parth">
+      <h3>Parth</h3>
+      <p class="role">Manager</p>
+      <p class="description">Parth ensures seamless daily operations. From team coordination to guest satisfaction, he is the backbone of the restaurant floor.</p>
+    </div>
+    <div class="team-card">
+      <img src="kartik.jpg" alt="Kartik">
+      <h3>Kartik</h3>
+      <p class="role">Assistant Manager</p>
+      <p class="description">Kartik supports management and handles event bookings, VIP guests, and customer feedback with a smile and quick response.</p>
+    </div>
+    <div class="team-card">
+      <img src="om.jpg" alt="Om">
+      <h3>Om</h3>
+      <p class="role">Kitchen Manager & Financer</p>
+      <p class="description">Om manages the heart of the restaurant — the kitchen. He also oversees finances and ensures smooth supply chain operations.</p>
+    </div>
+  </div>
+
+  <div class="waiter-section">
+    <h2>Our 30 Dedicated Waiters</h2>
+    <div class="waiter-list" id="waiter-list">
+      <!-- Waiters added dynamically -->
+    </div>
+  </div>
+
+  <button class="chef-button" onclick="goToChefPage()">Our Chef's</button>
+
+  <script>
+    function goToHome() {
+      window.location.href = "index1.html";
+    }
+
+    function goToChefPage() {
+      window.location.href = "chef.html";
+    }
+
+    const waiterNames = [
+      "Aryan", "Vikas", "Rohit", "Suresh", "Manish", "Amit", "Sahil", "Rahul", "Deepak", "Karan",
+      "Yash", "Prateek", "Tushar", "Abhishek", "Ravi", "Ajay", "Nikhil", "Naveen", "Harsh", "Ishaan",
+      "Sagar", "Dev", "Tarun", "Uday", "Nitin", "Varun", "Raj", "Vinay", "Ankit", "Suraj"
+    ];
+
+    const descriptions = [
+      "Dedicated and always punctual, known for his friendly attitude.",
+      "Specializes in handling large groups with ease and grace.",
+      "Always smiling and attentive to every customer need.",
+      "Known for his speed and memory of customer preferences.",
+      "Has a sharp eye for detail and presentation on the table."
+    ];
+
+    const waiterList = document.getElementById("waiter-list");
+
+    waiterNames.forEach((name, index) => {
+      const waiterCard = document.createElement("div");
+      waiterCard.className = "waiter-card";
+
+      const randomDescription = descriptions[index % descriptions.length];
+
+      waiterCard.innerHTML = `
+        <h4>${name}</h4>
+        <p>${randomDescription}</p>
+      `;
+
+      waiterList.appendChild(waiterCard);
+    });
+  </script>
+</body>
+</html>

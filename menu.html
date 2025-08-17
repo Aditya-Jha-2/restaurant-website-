@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Menu - Sizzle & Spice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #fff8f3, #fbeee0);
+      font-family: 'Roboto', sans-serif;
+      color: #333;
+    }
+
+    header {
+      background-color: #865d36;
+      padding: 40px 20px;
+      text-align: center;
+      color: #fff;
+      font-family: 'Playfair Display', serif;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 52px;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    .home-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #ffffff;
+      color: #865d36;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: background-color 0.3s ease;
+    }
+
+    .home-button:hover {
+      background-color: #f0e1d4;
+    }
+
+    .menu-section {
+      padding: 60px 25px;
+      max-width: 1350px;
+      margin: auto;
+    }
+
+    .category {
+      margin-bottom: 80px;
+    }
+
+    .category h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      margin-bottom: 30px;
+      color: #865d36;
+      text-align: center;
+      position: relative;
+    }
+
+    .category h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #a67950;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+      margin-top: 20px;
+    }
+
+    .item-card {
+      background: #ffffff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      position: relative;
+    }
+
+    .item-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .item-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: opacity 0.4s ease;
+    }
+
+    .item-info {
+      padding: 18px 20px;
+    }
+
+    .item-info h3 {
+      margin: 0;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .item-info p {
+      font-size: 15px;
+      color: #666;
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 38px;
+      }
+
+      .category h2 {
+        font-size: 30px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .item-info h3 {
+        font-size: 18px;
+      }
+
+      .item-info p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index1.html" class="home-button">Home</a>
+  <h1>Sizzle & Spice Menu</h1>
+</header>
+
+<div class="menu-section">
+
+  <!-- Starters -->
+  <div class="category">
+    <h2>Starters</h2>
+    <div class="items">
+      <div class="item-card">
+        <img src="https://d1mxd7n691o8sz.cloudfront.net/static/recipe/recipe/2023-12/Vegetable-Spring-Rolls-2-1-906001560ca545c8bc72baf473f230b4.jpg" alt="Spring Rolls">
+        <div class="item-info">
+          <h3>Veg Spring Rolls</h3>
+          <p>Golden crispy rolls stuffed with seasonal veggies and spices.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.sanpellegrino.com/sites/g/files/xknfdk1986/files/bruschetta_h_12.jpg" alt="Bruschetta">
+        <div class="item-info">
+          <h3>Tomato Basil Bruschetta</h3>
+          <p>Fresh tomatoes and basil on toasted sourdough with olive oil.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU3i3HmsVHdrpXqSmbVLo_SdxGtbKD8tdd6Q&s" alt="Loaded Nachos">
+        <div class="item-info">
+          <h3>Loaded Nachos</h3>
+          <p>Tortilla chips topped with beans, cheese, jalapeños and sour cream.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.mygingergarlickitchen.com/wp-content/rich-markup-images/4x3/4x3-garlic-bread.jpg" alt="Garlic Bread">
+        <div class="item-info">
+          <h3>Garlic Bread Supreme</h3>
+          <p>Cheesy garlic bread baked to perfection with Italian herbs.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-5HCEx2kahXwL3WPnSyTjvmyiUaJP92EOQw&s" alt="Shrimp Cocktail">
+        <div class="item-info">
+          <h3>Shrimp Cocktail</h3>
+          <p>Chilled jumbo shrimp served with tangy cocktail sauce.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Course -->
+  <div class="category">
+    <h2>Main Course</h2>
+    <div class="items">
+      <div class="item-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR06_XKqNGTxeArLJIFd1y7TN3eL-xtcIu46w&s" alt="Gourmet Burger">
+        <div class="item-info">
+          <h3>Classic Beef Burger</h3>
+          <p>Juicy beef patty, cheddar cheese, lettuce, tomato & secret sauce.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://content.jdmagicbox.com/v2/comp/navi-mumbai/h9/022pxx22.xx22.171007182505.i1h9/catalogue/laziz-pizza-sanpada-sector-1-navi-mumbai-pizza-outlets-1rrvdvc.jpg" alt="Pizza">
+        <div class="item-info">
+          <h3>Wood-Fired Margherita Pizza</h3>
+          <p>Tomato, mozzarella, basil & olive oil on wood-fired crust.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg" alt="Biryani">
+        <div class="item-info">
+          <h3>Chicken Dum Biryani</h3>
+          <p>Slow-cooked aromatic rice layered with spiced chicken.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://cafedelites.com/wp-content/uploads/2018/06/Garlic-Butter-Steak-Shrimp-Recipe-IMAGE-1.jpg" alt="Grilled Steak">
+        <div class="item-info">
+          <h3>Grilled Sirloin Steak</h3>
+          <p>Perfectly grilled sirloin served with herb butter and sides.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2023/12/Tawa-Paneer-Masala-2.jpg" alt="Paneer Masala">
+        <div class="item-info">
+          <h3>Paneer Tikka Masala</h3>
+          <p>Char-grilled paneer in creamy tomato and onion curry.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.ohmyveg.co.uk/wp-content/uploads/2024/10/paneer-hakka-noodles-720x720.jpg" alt="Hakka Noodles">
+        <div class="item-info">
+          <h3>Veg Hakka Noodles</h3>
+          <p>Stir-fried noodles tossed with vegetables and sauces.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://www.thecookierookie.com/wp-content/uploads/2024/05/street-tacos-recipe-2.jpg" alt="Tacos">
+        <div class="item-info">
+          <h3>Spicy Chicken Tacos</h3>
+          <p>Loaded soft tacos with shredded chicken, salsa, and crema.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desserts -->
+  <div class="category">
+    <h2>Desserts</h2>
+    <div class="items">
+      <div class="item-card">
+        <img src="https://www.momontimeout.com/wp-content/uploads/2023/09/no-bake-peanut-butter-cheesecake-square.jpeg" alt="Cheesecake">
+        <div class="item-info">
+          <h3>New York Cheesecake</h3>
+          <p>Creamy cheesecake with a buttery graham cracker crust.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://carveyourcraving.com/wp-content/uploads/2021/06/chocolate-icecream-in-an-icecream-maker.jpg" alt="Ice Cream">
+        <div class="item-info">
+          <h3>Triple Scoop Ice Cream</h3>
+          <p>Vanilla, chocolate & strawberry served with waffle cone.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://tatyanaseverydayfood.com/wp-content/uploads/2022/03/The-Best-Dark-Chocolate-Cake-Recipe-3.jpg" alt="Chocolate Cake">
+        <div class="item-info">
+          <h3>Molten Lava Cake</h3>
+          <p>Rich chocolate cake with gooey molten center and vanilla ice cream.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2024/2/384944363/DN/MV/KT/144303146/gulab-jamun-desi-ghee.jpg" alt="Gulab Jamun">
+        <div class="item-info">
+          <h3>Gulab Jamun</h3>
+          <p>Sweet milk-solid dumplings soaked in cardamom syrup.</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="https://handletheheat.com/wp-content/uploads/2023/12/best-tiramisu-recipe-SQUARE.jpg" alt="Tiramisu">
+        <div class="item-info">
+          <h3>Tiramisu</h3>
+          <p>Layered coffee-soaked ladyfingers with mascarpone & cocoa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
